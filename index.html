@@ -1,83 +1,51 @@
-
-<!DOCTYPE html>
-<html lang="hi">
+<!doctype html>
+<html lang="gu">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DREAM 2027 IPL</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DREAM 2027 IPL | ડેશબોર્ડ</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#071426;color:white}
-header{padding:20px;text-align:center;background:#102746;border-bottom:2px solid #e8bd55}
-header h1{color:#f5ca61;margin:0;font-size:27px}
-header p{color:#c3d0e0;margin-bottom:0}
-.hero{text-align:center;padding:55px 18px;background:linear-gradient(140deg,#173d69,#071426)}
-.hero h2{font-size:29px;color:#f5ca61}
-.hero p{line-height:1.6;color:#d4dfed}
-.btn{display:inline-block;padding:13px 22px;background:#e9bd51;color:#102039;text-decoration:none;border-radius:8px;font-weight:bold;margin-top:12px}
-.section{padding:22px 16px}
-.section h2{color:#f5ca61}
-.card{background:#122844;border:1px solid #315071;border-radius:13px;padding:19px;margin:15px 0}
-.teams{display:flex;justify-content:space-around;align-items:center;font-size:23px;font-weight:bold}
-.vs{color:#f5ca61}
-.small{color:#b9c8db;font-size:14px}
-footer{text-align:center;padding:25px;color:#9eafc4;border-top:1px solid #294666}
+:root{--bg:#081426;--panel:#10233d;--panel2:#172e4d;--gold:#f4c86a;--text:#f4f7fb;--muted:#aebbd0;--green:#35c78a}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#071225,#0d1d34 55%,#101c30);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Gujarati",sans-serif;min-height:100vh}
+.wrap{max-width:1050px;margin:auto;padding:20px 16px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.brand{font-weight:900;letter-spacing:.3px;color:var(--gold);font-size:clamp(21px,4vw,30px)}.sub{color:var(--muted);font-size:13px;margin-top:4px}.mark{border:1px solid #66532c;color:var(--gold);border-radius:14px;padding:11px 13px;font-size:22px;background:#14243a}
+h1{font-size:22px;margin:0 0 5px}p{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.card{background:linear-gradient(145deg,var(--panel),#102039);border:1px solid #263b58;border-radius:17px;padding:17px;box-shadow:0 12px 28px #0002}.stat-icon{font-size:20px;color:var(--gold)}.num{font-size:29px;font-weight:800;margin:7px 0 2px}.small{font-size:12px;color:var(--muted)}.section{margin-top:18px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:11px}.section-head h2{font-size:17px;margin:0}.pill{font-size:11px;color:#b7f2d8;background:#123d35;border:1px solid #23694f;border-radius:99px;padding:5px 9px}.match{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.match-teams{font-size:20px;font-weight:800}.match-meta{font-size:13px;color:var(--muted);margin-top:5px}.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed #40536d;border-radius:14px}.actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.action{display:flex;align-items:center;gap:12px;background:var(--panel2);border:1px solid #2b4261;color:var(--text);padding:14px;border-radius:13px;text-decoration:none;font-weight:650}.action span{font-size:20px;color:var(--gold)}.foot{text-align:center;color:#8292aa;font-size:11px;margin-top:26px}.notice{background:#2a2619;border:1px solid #705b2b;color:#f4d994;padding:12px 14px;border-radius:12px;font-size:12px;line-height:1.6;margin-top:15px}
+@media(max-width:650px){.stats{grid-template-columns:repeat(2,1fr)}.actions{grid-template-columns:1fr}.wrap{padding:16px 12px 30px}.card{padding:14px}}
 </style>
 </head>
 <body>
-
-<header>
-<h1>🏏 DREAM 2027 IPL</h1>
-<p>Cricket Contest Platform</p>
+<main class="wrap">
+<header class="top">
+  <div><div class="brand">DREAM 2027 IPL</div><div class="sub">તમારું ક્રિકેટ ડેશબોર્ડ</div></div>
+  <div class="mark" aria-hidden="true">🏆</div>
 </header>
-
-<section class="hero">
-<h2>Welcome to DREAM 2027 IPL</h2>
-<p>अपना पसंदीदा कॉन्टेस्ट चुनिए और क्रिकेट का मजा लीजिए।</p>
-<a href="#contests" class="btn">EXPLORE CONTESTS</a>
+<section>
+  <h1>સ્વાગત છે!</h1><p>તમારા કોંટેસ્ટ અને મેચની માહિતી એક જ જગ્યાએ જુઓ.</p>
 </section>
-
-<section class="section" id="contests">
-<h2>🏆 Available Contests</h2>
-
-<div class="card">
-<div class="teams">
-<span>GT</span>
-<span class="vs">VS</span>
-<span>RCB</span>
-</div>
-<p class="small" style="text-align:center">Sample Match · Contest 1</p>
-<a href="#details" class="btn">VIEW CONTEST</a>
-</div>
-
-<div class="card">
-<h3>Contest 2</h3>
-<p class="small">Coming Soon</p>
-</div>
-
-<div class="card">
-<h3>Contest 3</h3>
-<p class="small">Coming Soon</p>
-</div>
+<section class="stats" aria-label="ડેશબોર્ડ આંકડા">
+  <div class="card"><div class="stat-icon">🏆</div><div class="num" id="contestCount">5</div><div class="small">કુલ કોંટેસ્ટ</div></div>
+  <div class="card"><div class="stat-icon">🟢</div><div class="num">0</div><div class="small">એક્ટિવ કોંટેસ્ટ</div></div>
+  <div class="card"><div class="stat-icon">👥</div><div class="num">0</div><div class="small">કુલ ખેલાડીઓ</div></div>
+  <div class="card"><div class="stat-icon">🧩</div><div class="num">75</div><div class="small">ટીમ સ્લોટ (5 × 15)</div></div>
 </section>
-
-<section class="section" id="details">
-<h2>How to Play</h2>
-<div class="card">
-<p>1. अपना कॉन्टेस्ट चुनें।</p>
-<p>2. दोनों टीमों के खिलाड़ी देखें।</p>
-<p>3. उपलब्ध 15 कॉम्बिनेशन में से एक या अधिक चुनें।</p>
-<p>4. हर कॉम्बिनेशन केवल एक खिलाड़ी बुक कर सकता है।</p>
-<p>5. कैंसल करने पर कॉम्बिनेशन फिर उपलब्ध होगा।</p>
-<p>6. मुकाबला वर्चुअल पॉइंट्स पर होगा।</p>
-</div>
+<section class="section card">
+  <div class="section-head"><h2>🏏 મેચ અને કોંટેસ્ટ</h2><span class="pill">ડેશબોર્ડ</span></div>
+  <div class="empty">હાલમાં કોઈ મેચ ઉમેરેલી નથી.<br><span class="small">એડમિન પેનલમાંથી મેચ ઉમેર્યા પછી અહીં દેખાશે.</span></div>
 </section>
-
-<footer>
-DREAM 2027 IPL<br>
-Free Virtual Points Cricket Platform
-</footer>
-
+<section class="section card">
+  <div class="section-head"><h2>⚙️ એડમિન મેનુ</h2><span class="small">વ્યવસ્થાપન</span></div>
+  <div class="actions">
+    <a class="action" href="#" onclick="demo('નવો કોંટેસ્ટ બનાવો');return false"><span>➕</span> નવો કોંટેસ્ટ બનાવો</a>
+    <a class="action" href="#" onclick="demo('ખેલાડીઓ જુઓ');return false"><span>👥</span> ખેલાડીઓ જુઓ</a>
+    <a class="action" href="#" onclick="demo('મેચ અને સમય સેટ કરો');return false"><span>📅</span> મેચ અને સમય સેટ કરો</a>
+    <a class="action" href="#" onclick="demo('વેબસાઇટ સેટિંગ્સ');return false"><span>⚙️</span> વેબસાઇટ સેટિંગ્સ</a>
+  </div>
+  <div class="notice">નોંધ: આ પ્રથમ ડેશબોર્ડ ડિઝાઇન છે. હજી Firebase સાથે જોડાયેલું નથી; બટનો હાલ નમૂના તરીકે છે. વાસ્તવિક ખેલાડી ડેટા અને ટીમ પસંદગી સક્રિય કરવા પહેલાં સુરક્ષિત Firebase સેટઅપ કરાશે.</div>
+</section>
+<div class="foot">DREAM 2027 IPL · મફત વર્ચ્યુઅલ પોઇન્ટ્સ ક્રિકેટ પ્લેટફોર્મ</div>
+</main>
+<script>
+function demo(label){alert(label+' — આ વિકલ્પ આગળના વિકાસના તબક્કામાં સક્રિય થશે.');}
+</script>
 </body>
 </html>
-
